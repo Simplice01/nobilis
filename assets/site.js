@@ -3,7 +3,7 @@
   "use strict";
 
   /* ===== À CONFIGURER ===== */
-  var WHATSAPP_NUMBER = "22994776256";   // format international, sans + ni espaces
+  var WHATSAPP_NUMBER = "22941578979";   // format international, sans + ni espaces
   var PIXEL_ID = "1485829026780181";     // pixel Meta ("" pour désactiver)
 
   var MESSAGES = {
@@ -12,6 +12,7 @@
     correction:     "Bonjour, je souhaite la correction et l'amélioration de mon mémoire.",
     "mise-en-forme":"Bonjour, je souhaite la mise en forme académique de mon mémoire.",
     powerpoint:     "Bonjour, je souhaite un PowerPoint pour ma soutenance.",
+    produits:       "Bonjour Nobilis, j'ai une question sur vos guides.",
     general:        "Bonjour Nobilis, je souhaite des informations sur vos services."
   };
   var QUESTIONS = "\n\nNiveau : \nThème : \nDate de dépôt : ";
@@ -28,7 +29,7 @@
   /* Liens WhatsApp : chaque bouton porte data-wa="<service>" */
   document.querySelectorAll("[data-wa]").forEach(function (a) {
     var key = a.getAttribute("data-wa");
-    a.href = waUrl((MESSAGES[key] || MESSAGES.general) + QUESTIONS);
+    a.href = waUrl((MESSAGES[key] || MESSAGES.general) + (key === "produits" ? "" : QUESTIONS));
     a.target = "_blank"; a.rel = "noopener";
     a.addEventListener("click", function () { track("Contact", { content_name: key }); });
   });
