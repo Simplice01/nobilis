@@ -294,3 +294,30 @@ dialog.lightbox .close{position:absolute;top:10px;right:10px;width:40px;height:4
 .legal h3{font-size:16px;color:var(--black);margin-top:6px}
 .legal p{color:var(--muted)}
 .legal a{color:var(--black);border-bottom:1px solid var(--gold)}
+
+/* ---------- Services v2 : chiffres en tête + services numérotés ---------- */
+.svc-hero{padding-top:clamp(24px,4vw,44px)}
+.svc-hero .h1{margin:22px 0 12px}
+.mini-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:640px}
+.mini-stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.mini-stats b{display:block;font-size:clamp(20px,2.6vw,26px);font-weight:800;color:var(--black);letter-spacing:-.02em;line-height:1.1}
+.mini-stats span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35;margin-top:4px}
+.svc-list{gap:22px;padding-top:8px}
+.svc{position:relative;border-width:1.5px}
+.svc-num{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+.svc-num b{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--black);color:var(--gold-2);font-size:22px;font-weight:800;flex:none}
+.svc-num span{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.price-box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:8px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;white-space:nowrap;color:var(--muted)}
+.pill b{color:var(--black);font-weight:800}
+.split{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.split .ico{color:var(--gold);width:17px;height:17px}
+.svc-foot{border-top:0;padding-top:4px}
+@media (max-width:620px){
+  .mini-stats{gap:6px}
+  .mini-stats div{padding:10px 8px}
+  .mini-stats span{font-size:11.5px}
+  .svc-num b{width:40px;height:40px;font-size:19px}
+}
+.mini-stats div{display:flex;flex-direction:column;justify-content:center}
